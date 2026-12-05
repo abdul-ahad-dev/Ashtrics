@@ -10720,3 +10720,38 @@ video {
 .mega-menu .dropdown-link:hover {
   background-color: #F7F7F8 !important;
 }
+
+/* ==========================================================================
+   WARM YELLOW (#FEF7E6 / #E9A31D) SECTION & ACCENT OVERRIDES (2026-12-06e)
+   ========================================================================== */
+.core-services-section,
+.comparison-home-section,
+.support-suite-section,
+.one-place-section {
+  background-color: #FEF7E6 !important;
+  border-top: 1px solid #F4D078 !important;
+  border-bottom: 1px solid #F4D078 !important;
+  color: #071826 !important;
+}
+
+.core-services-section .service-card,
+.comparison-home-section .comparison-card,
+.comparison-home-section table {
+  background-color: #FFFFFF !important;
+  border: 1px solid #F4D078 !important;
+  color: #071826 !important;
+}
+
+.section-eyebrow,
+.eyebrow-badge {
+  background-color: #FEF7E6;
+  color: #8A5800;
+  border: 1px solid #F4D078;
+}
+
+.pricing-section .section-eyebrow,
+#packagesPreview .section-eyebrow {
+  background-color: #E9A31D !important;
+  color: #071826 !important;
+  border-color: #E9A31D !important;
+}

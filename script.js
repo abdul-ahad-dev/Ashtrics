@@ -590,7 +590,7 @@ function initComparisonFilters() {
       } else if (category === 'gov') {
         const match = row.classList.contains('row-gov');
         row.style.display = match ? '' : 'none';
-        row.style.backgroundColor = match ? '#F4F9FC' : '';
+        row.style.backgroundColor = match ? '#FEF7E6' : '';
       } else if (category === 'tax') {
         const match = row.classList.contains('row-tax');
         row.style.display = match ? '' : 'none';

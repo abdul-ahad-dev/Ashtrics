@@ -10706,3 +10706,17 @@ video {
 .one-place-section {
   background-color: #F7F7F8 !important;
 }
+
+/* Tighten cosmic hero padding so H1, CTAs, pills, switcher, and globe top sit above the fold */
+.hero-section.hero-cosmic {
+  padding-top: 3.25rem !important;
+  min-height: 680px !important;
+}
+
+.hero-cosmic .hero-actions {
+  margin-bottom: 1.5rem !important;
+}
+
+.mega-menu .dropdown-link:hover {
+  background-color: #F7F7F8 !important;
+}

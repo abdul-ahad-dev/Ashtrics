@@ -10,13 +10,12 @@ window.Ashtrics_CONFIG = {
     phoneHref: 'tel:WhatsApp / Email Support',
     whatsappNumber: '', // [REAL DATA NEEDED: Replace with verified WhatsApp Business number]
     email: 'support@ashtricsinc.com',
-    hours: 'Mon – Fri: 9:00 AM – 6:00 PM PKT',
-    officeAddress: 'Karachi, Pakistan' // [REAL DATA NEEDED: Add full verified street address & SECP registration]
+    hours: 'Mon – Fri: 9:00 AM – 6:00 PM (UTC+5)',
+    officeAddress: 'Global Remote | Operating Worldwide' // [REAL DATA NEEDED: Add full verified street address]
   },
-  // [OWNER TO CONFIRM FINAL COPY]: Update hero headline/description for US-only vs US/UK scope.
   hero: {
-    headline: 'Formation Faster',
-    description: 'Launch your business from anywhere in the world. We handle the paperwork, filings, and compliance so you can focus on building your vision.'
+    headline: 'Your company in the US or UK, built for <span class="hero-highlight">global business.</span>',
+    description: 'Form a US LLC or a UK Ltd and bank, trade and grow across borders, with every filing handled for you.'
   },
   // [OWNER TO CONFIRM FINAL COPY]: 6 Core Services for "Start Smart. Stay Compliant."
   coreServices: [

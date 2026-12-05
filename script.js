@@ -919,7 +919,7 @@ function initMasterUxControls() {
     const heroTitle = document.getElementById('heroTitle');
     const heroDesc = document.getElementById('heroDescription');
     if (cfg.hero && heroTitle && cfg.hero.headline) {
-      heroTitle.textContent = cfg.hero.headline;
+      heroTitle.innerHTML = cfg.hero.headline;
     }
     if (cfg.hero && heroDesc && cfg.hero.description) {
       heroDesc.textContent = cfg.hero.description;

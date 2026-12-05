@@ -10632,3 +10632,63 @@ video {
 .site-footer a:hover {
   color: #E9A31D !important;
 }
+
+
+/* ==========================================================================
+   LIGHT BLUE (#EAF3F8) + YELLOW (#E9A31D) FOOTER & ACCENTS (2026-12-06e)
+   ========================================================================== */
+.core-services-section,
+.support-suite-section,
+.one-place-section {
+  background-color: #EAF3F8 !important;
+}
+
+#feePledge,
+.fee-pledge-section {
+  background: linear-gradient(135deg, #EAF3F8 0%, #FEF7E6 100%) !important;
+  border-top: 1px solid #B8D8EA !important;
+  border-bottom: 1px solid #F4D078 !important;
+}
+
+.site-footer {
+  background-color: #E9A31D !important;
+  border-top: 4px solid #006599 !important;
+  color: #071826 !important;
+}
+
+.site-footer h2,
+.site-footer h3,
+.site-footer h4,
+.site-footer p,
+.site-footer li,
+.site-footer span,
+.site-footer a,
+.site-footer .footer-bottom,
+.site-footer .footer-legal {
+  color: #071826 !important;
+}
+
+.site-footer a:hover {
+  color: #006599 !important;
+  text-decoration: underline;
+}
+
+.site-footer .brand-logo-svg path:nth-child(1),
+.site-footer .brand-logo-svg path:nth-child(2) {
+  fill: #006599 !important;
+}
+
+.site-footer .brand-logo-svg path:nth-child(3) {
+  fill: #071826 !important;
+}
+
+#cookiePillNotice {
+  background: #FFFFFF !important;
+  color: #071826 !important;
+  border: 2px solid #006599 !important;
+}
+
+#cookiePillNotice button {
+  background: #006599 !important;
+  color: #FFFFFF !important;
+}

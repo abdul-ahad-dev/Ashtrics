@@ -1,5 +1,5 @@
 /**
- * Fintrix Global - Production Client Script
+ * Ashtrics Inc - Production Client Script
  * Dual-Jurisdiction US & UK Company Formation & Compliance Ecosystem
  */
 
@@ -104,11 +104,11 @@ function initDropdownMenus() {
 }
 
 /* ==========================================================================
-   4. 5-Step Business Journey + Interactive Fintrix Client Console
+   4. 5-Step Business Journey + Interactive ASHTRICS FILING WORKFLOW
    ========================================================================== */
 function initJourneyConsole() {
   const stepsList = document.getElementById('journeyStepsList');
-  const consoleCard = document.getElementById('fintrixClientConsole');
+  const consoleCard = document.getElementById('AshtricsClientConsole');
   if (!stepsList || !consoleCard) return;
 
   const stepMeta = {
@@ -892,14 +892,14 @@ function initMasterUxControls() {
   const cookieOk = document.getElementById('cookieOkBtn');
   if (cookiePill && cookieOk) {
     try {
-      if (localStorage.getItem('fintrix_cookie_ok') === '1') {
+      if (localStorage.getItem('Ashtrics_cookie_ok') === '1') {
         cookiePill.classList.add('hidden');
       }
     } catch (_) {}
     cookieOk.addEventListener('click', () => {
       cookiePill.classList.add('hidden');
       try {
-        localStorage.setItem('fintrix_cookie_ok', '1');
+        localStorage.setItem('Ashtrics_cookie_ok', '1');
       } catch (_) {}
     });
   }
@@ -913,8 +913,8 @@ function initMasterUxControls() {
     }
   });
 
-  // 6. Hydrate Hero, Core Services, and Banking Text Cards from FINTRIX_CONFIG
-  const cfg = window.FINTRIX_CONFIG;
+  // 6. Hydrate Hero, Core Services, and Banking Text Cards from Ashtrics_CONFIG
+  const cfg = window.Ashtrics_CONFIG;
   if (cfg) {
     const heroTitle = document.getElementById('heroTitle');
     const heroDesc = document.getElementById('heroDescription');

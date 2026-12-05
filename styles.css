@@ -1,5 +1,5 @@
 /* ==========================================================================
-   FINTRIX GLOBAL - OFFICIAL DESIGN SYSTEM & STYLESHEET
+   Ashtrics Inc - OFFICIAL DESIGN SYSTEM & STYLESHEET
    Brand Colors:
      - Primary Light Blue: #005D95
      - Primary Dark Blue:  #004773
@@ -10488,4 +10488,12 @@ video {
 .btn-primary:hover svg,
 .btn-secondary:hover svg {
   transform: translateX(4px);
+}
+
+.provider-text-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--ink-primary);
+  letter-spacing: -0.01em;
 }

@@ -10580,3 +10580,55 @@ video {
   background: transparent !important;
   box-shadow: none !important;
 }
+
+
+/* ==========================================================================
+   GOLD (#E9A31D) BRAND ACCENTS & WCAG AAA CONTRAST (2026-12-06d)
+   ========================================================================== */
+.top-announcement-bar a,
+.announcement-bar a,
+.top-bar a {
+  color: #E9A31D !important;
+  font-weight: 600;
+}
+
+.pricing-card.is-popular,
+.pricing-card--popular {
+  border: 2px solid #E9A31D !important;
+}
+
+.pricing-card .popular-badge,
+.pricing-card .badge-popular {
+  background-color: #E9A31D !important;
+  color: #071826 !important;
+  font-weight: 700;
+}
+
+#btnFindMyPlan,
+.plan-finder-btn,
+.final-cta-section .btn-primary,
+.final-cta-section .hero-btn-gold {
+  background-color: #E9A31D !important;
+  border-color: #E9A31D !important;
+  color: #071826 !important;
+  font-weight: 700;
+}
+
+#btnFindMyPlan:hover,
+.plan-finder-btn:hover,
+.final-cta-section .btn-primary:hover {
+  background-color: #CF8E12 !important;
+  border-color: #CF8E12 !important;
+  color: #071826 !important;
+}
+
+.step-number-badge,
+.journey-step-num {
+  background-color: #FEF6E6;
+  color: #9A6400;
+  border: 1px solid #F7D794;
+}
+
+.site-footer a:hover {
+  color: #E9A31D !important;
+}

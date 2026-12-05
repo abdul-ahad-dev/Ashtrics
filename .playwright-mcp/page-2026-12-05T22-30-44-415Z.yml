@@ -1,0 +1,1041 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#mainContent"
+  - region "Quick Contact & Hours" [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: US & UK Formation
+        - text: Clear steps, itemized quotes & post-registration support
+      - generic [ref=e8]:
+        - generic [ref=e9]: "Mon – Fri: 9:00 AM – 6:00 PM (UTC+5)"
+        - link "WhatsApp / Email Support" [ref=e11] [cursor=pointer]:
+          - /url: tel:WhatsApp / Email Support
+        - link "Chat on WhatsApp" [ref=e13] [cursor=pointer]:
+          - /url: contact.html?text=Hello%2C%20I%20would%20like%20help%20with%20company%20formation.
+  - banner [ref=e14]:
+    - generic [ref=e15]:
+      - link "Ashtrics Inc Home" [ref=e16] [cursor=pointer]:
+        - /url: index.html
+      - navigation "Main Navigation" [ref=e21]:
+        - list [ref=e22]:
+          - listitem [ref=e23]:
+            - link "Home" [ref=e24] [cursor=pointer]:
+              - /url: index.html
+          - listitem [ref=e25]:
+            - button "Company Formation ▾" [ref=e26] [cursor=pointer]:
+              - text: Company Formation
+              - generic [ref=e27]: ▾
+          - listitem [ref=e28]:
+            - link "Services" [ref=e29] [cursor=pointer]:
+              - /url: services.html
+          - listitem [ref=e30]:
+            - link "Pricing" [ref=e31] [cursor=pointer]:
+              - /url: pricing.html
+          - listitem [ref=e32]:
+            - link "US LLC vs UK LTD" [ref=e33] [cursor=pointer]:
+              - /url: us-llc-vs-uk-ltd.html
+          - listitem [ref=e34]:
+            - link "Resources" [ref=e35] [cursor=pointer]:
+              - /url: resources.html
+          - listitem [ref=e36]:
+            - link "About Us" [ref=e37] [cursor=pointer]:
+              - /url: about.html
+          - listitem [ref=e38]:
+            - link "Contact Us" [ref=e39] [cursor=pointer]:
+              - /url: contact.html
+      - generic [ref=e40]:
+        - link "Talk to an Expert" [ref=e41] [cursor=pointer]:
+          - /url: contact.html
+        - link "Start Your Company →" [ref=e42] [cursor=pointer]:
+          - /url: "#packagesPreview"
+  - main [ref=e43]:
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Formation Faster" [level=1] [ref=e47]
+        - paragraph [ref=e48]: Launch your business from anywhere in the world. We handle the paperwork, filings, and compliance so you can focus on building your vision.
+        - generic [ref=e49]:
+          - link "Start my company" [ref=e50] [cursor=pointer]:
+            - /url: contact.html
+          - link "See pricing" [ref=e51] [cursor=pointer]:
+            - /url: pricing.html
+      - generic [ref=e52]:
+        - generic "Key benefits" [ref=e53]:
+          - generic [ref=e54]: One team, both jurisdictions
+          - generic [ref=e57]: Fully remote setup
+          - generic [ref=e60]: Banking, tax and compliance
+        - group "Focus jurisdiction on globe" [ref=e63]:
+          - button "Both" [pressed] [ref=e64] [cursor=pointer]
+          - button "US · LLC" [ref=e65] [cursor=pointer]
+          - button "UK · Ltd" [ref=e66] [cursor=pointer]
+        - generic [ref=e67]:
+          - generic [ref=e70]:
+            - strong [ref=e71]: United States · LLC
+            - generic [ref=e72]: All 50 States · $199 + state fees
+          - generic [ref=e75]:
+            - strong [ref=e76]: United Kingdom · Ltd
+            - generic [ref=e77]: Companies House · £149 + statutory fee
+        - generic "Interactive 3D Earth globe showing US and UK formation hubs" [ref=e79]
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: CHOOSE YOUR MARKET
+        - heading "Select the Right Jurisdiction for Your Business" [level=2] [ref=e84]
+        - paragraph [ref=e85]: Register in the United States or the United Kingdom with transparent itemized pricing and clear ongoing obligations.
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: United States
+          - heading "Register a company in the United States" [level=3] [ref=e89]
+          - paragraph [ref=e90]: Learn about LLC and corporation formation, state choice, EIN and yearly obligations.
+          - list [ref=e91]:
+            - listitem [ref=e92]: LLC or corporation formation
+            - listitem [ref=e95]: EIN assistance
+            - listitem [ref=e98]: Registered agent
+            - listitem [ref=e101]: Banking application guidance
+            - listitem [ref=e104]: Tax and annual compliance
+          - link "Explore USA Formation →" [ref=e107] [cursor=pointer]:
+            - /url: usa-formation.html
+        - generic [ref=e108]:
+          - generic [ref=e109]: United Kingdom
+          - heading "Register a company in the United Kingdom" [level=3] [ref=e110]
+          - paragraph [ref=e111]: Learn about UK LTD registration, director identity verification, the registered office and annual duties.
+          - list [ref=e112]:
+            - listitem [ref=e113]: UK LTD formation
+            - listitem [ref=e116]: Companies House filing
+            - listitem [ref=e119]: Registered address
+            - listitem [ref=e122]: VAT and EORI support
+            - listitem [ref=e125]: Annual compliance
+          - link "Explore UK Formation →" [ref=e128] [cursor=pointer]:
+            - /url: uk-formation.html
+      - generic [ref=e129]:
+        - text: Not sure which to choose?
+        - link "Compare US LLC and UK LTD →" [ref=e130] [cursor=pointer]:
+          - /url: "#comparisonHome"
+    - generic [ref=e132]:
+      - generic [ref=e133]:
+        - generic [ref=e134]: CORE SERVICES
+        - heading "Start Smart. Stay Compliant." [level=2] [ref=e135]
+        - paragraph [ref=e136]: Everything you need to form, document, and maintain your US or UK company with transparent scope from day one.
+      - generic [ref=e137]:
+        - article [ref=e138]:
+          - heading "Start Your Business" [level=3] [ref=e143]
+          - paragraph [ref=e144]: We help you register your US LLC or UK LTD remotely, ensuring clean compliance from day one.
+        - article [ref=e145]:
+          - heading "Business Documentation" [level=3] [ref=e150]
+          - paragraph [ref=e151]: We prepare essential corporate records for banking, taxes, and e-commerce, including your Operating Agreement and Articles of Organization.
+        - article [ref=e152]:
+          - heading "Registered Agent Service" [level=3] [ref=e157]
+          - paragraph [ref=e158]: We coordinate a trusted Registered Agent to receive official state and legal correspondence on your behalf.
+        - article [ref=e159]:
+          - heading "Sales Tax & Reseller Support" [level=3] [ref=e163]
+          - paragraph [ref=e164]: We help set up your US sales tax permits and reseller documentation so you can stay compliant while sourcing tax-exempt inventory.
+        - article [ref=e165]:
+          - heading "Dedicated Bookkeeping" [level=3] [ref=e169]
+          - paragraph [ref=e170]: We organize and categorize your business transactions across deposit accounts and payment processors so your books stay audit-ready.
+        - article [ref=e171]:
+          - heading "Business Taxes" [level=3] [ref=e176]
+          - paragraph [ref=e177]: We coordinate your annual tax paperwork with independent tax professionals to help maintain good standing and avoid late-filing penalties.
+    - generic [ref=e179]:
+      - generic [ref=e180]:
+        - generic [ref=e181]: YOUR BUSINESS JOURNEY
+        - heading "Registration is the first step, not the last." [level=2] [ref=e182]
+        - paragraph [ref=e183]: Each stage links to the next, so your company stays organized as it grows. Click any step to preview the workflow.
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - button "1 Form — Register your US LLC or UK LTD We run name availability checks, prepare your formation filings, and lodge directly with the state registry or Companies House." [expanded] [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]:
+              - generic [ref=e188]: "1"
+              - heading "Form — Register your US LLC or UK LTD" [level=3] [ref=e189]
+            - generic [ref=e190]: We run name availability checks, prepare your formation filings, and lodge directly with the state registry or Companies House.
+          - button "2 Set up — Get tax IDs and registrations" [ref=e191] [cursor=pointer]:
+            - generic [ref=e192]:
+              - generic [ref=e193]: "2"
+              - heading "Set up — Get tax IDs and registrations" [level=3] [ref=e194]
+          - button "3 Operate — Prepare bank & payment applications" [ref=e195] [cursor=pointer]:
+            - generic [ref=e196]:
+              - generic [ref=e197]: "3"
+              - heading "Operate — Prepare bank & payment applications" [level=3] [ref=e198]
+          - button "4 Protect — Register your trademark" [ref=e199] [cursor=pointer]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: "4"
+              - heading "Protect — Register your trademark" [level=3] [ref=e202]
+          - button "5 Comply — Keep filings & renewals on schedule" [ref=e203] [cursor=pointer]:
+            - generic [ref=e204]:
+              - generic [ref=e205]: "5"
+              - heading "Comply — Keep filings & renewals on schedule" [level=3] [ref=e206]
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - text: ASHTRICS FILING WORKFLOW
+              - 'heading "Stage 1: Entity Formation" [level=4] [ref=e210]'
+            - generic [ref=e211]: Step 1 of 5
+          - generic [ref=e212]:
+            - generic [ref=e213]:
+              - generic [ref=e214]:
+                - strong [ref=e215]: 1. Articles / Companies House Filing
+                - text: Name check & official state/registry lodgement
+              - generic [ref=e216]: Active Stage
+            - generic [ref=e217]:
+              - generic [ref=e218]:
+                - strong [ref=e219]: 2. Tax ID & Registrations (EIN / VAT)
+                - text: IRS Form SS-4 or HMRC VAT/EORI preparation
+              - generic [ref=e220]: Pending
+            - generic [ref=e221]:
+              - generic [ref=e222]:
+                - strong [ref=e223]: 3. Banking & Payment Readiness Pack
+                - text: Document package & activity summary (provider decides)
+              - generic [ref=e224]: Pending
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - strong [ref=e227]: 4. Brand & Trademark Protection
+                - text: USPTO / UK IPO search & application preparation
+              - generic [ref=e228]: Pending
+            - generic [ref=e229]:
+              - generic [ref=e230]:
+                - strong [ref=e231]: 5. Ongoing Annual Compliance
+                - text: Annual reports, confirmation statements & reminders
+              - generic [ref=e232]: Pending
+          - generic [ref=e235]:
+            - generic [ref=e236]: "Progress: 20% — Formation Filing Ready"
+            - link "Request Itemized Quote →" [ref=e237] [cursor=pointer]:
+              - /url: contact.html
+    - generic [ref=e239]:
+      - generic [ref=e240]:
+        - generic [ref=e241]: ONE UNIFIED WORKFLOW
+        - heading "Everything Your US or UK Entity Needs in One Place" [level=2] [ref=e242]
+        - paragraph [ref=e243]: Scroll through or select any pillar below to explore what Ashtrics Inc prepares and manages for your business.
+      - tablist "Ashtrics Inc Core Features" [ref=e245]:
+        - tab "Company Formation" [selected] [ref=e246] [cursor=pointer]
+        - tab "Registered Agent & Address" [ref=e247] [cursor=pointer]
+        - tab "EIN, ITIN & Tax Filings" [ref=e248] [cursor=pointer]
+        - tab "Banking & Payment Prep" [ref=e249] [cursor=pointer]
+        - tab "Annual Compliance" [ref=e250] [cursor=pointer]
+      - generic [ref=e251]:
+        - article [ref=e252]:
+          - generic [ref=e253]:
+            - generic [ref=e254]:
+              - generic [ref=e255]: Entity Formation Docket
+              - generic [ref=e256]: State & UK Filings
+            - generic [ref=e257]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: Name Availability Check
+                - strong [ref=e260]: Included
+              - generic [ref=e261]:
+                - generic [ref=e262]: Articles / IN01 Filing
+                - strong [ref=e263]: Prepared & Lodged
+              - generic [ref=e264]:
+                - generic [ref=e265]: Operating Agreement / Articles
+                - strong [ref=e266]: Digital Delivery
+              - generic [ref=e267]:
+                - generic [ref=e268]: Government Fee Transparency
+                - strong [ref=e269]: Billed at Cost
+          - generic [ref=e270]:
+            - heading "Form Your US LLC or UK LTD Without Administrative Errors" [level=3] [ref=e271]
+            - paragraph [ref=e272]: We guide you on jurisdiction choice, verify company name availability, and file directly with US Secretaries of State or UK Companies House.
+            - list [ref=e273]:
+              - listitem [ref=e274]:
+                - generic [ref=e277]: US LLC or C-Corp formation in Wyoming, Delaware, New Mexico, or Florida
+              - listitem [ref=e278]:
+                - generic [ref=e281]: UK Private Limited Company (LTD) incorporation with director ID guidance
+              - listitem [ref=e282]:
+                - generic [ref=e285]: Standard Operating Agreement or Articles of Association templates
+              - listitem [ref=e286]:
+                - generic [ref=e289]: 100% digital ownership and delivery of official stamped certificates
+            - link "Explore Formation Services →" [ref=e290] [cursor=pointer]:
+              - /url: services.html#company-formation
+        - article [ref=e291]:
+          - generic [ref=e292]:
+            - generic [ref=e293]:
+              - generic [ref=e294]: Registered Office & Mailroom
+              - generic [ref=e295]: Privacy Shield
+            - generic [ref=e296]:
+              - generic [ref=e297]:
+                - generic [ref=e298]: In-State Registered Agent
+                - strong [ref=e299]: Physical Street Address
+              - generic [ref=e300]:
+                - generic [ref=e301]: UK Registered Office
+                - strong [ref=e302]: London Commercial Suite
+              - generic [ref=e303]:
+                - generic [ref=e304]: Official Mail Intake
+                - strong [ref=e305]: Scanned to PDF
+              - generic [ref=e306]:
+                - generic [ref=e307]: Home Address Exposure
+                - strong [ref=e308]: Protected from Public Record
+          - generic [ref=e309]:
+            - heading "Protect Your Privacy with Commercial Registered Representation" [level=3] [ref=e310]
+            - paragraph [ref=e311]: Every US LLC and UK LTD needs an official in-jurisdiction address to receive government and legal notices.
+            - list [ref=e312]:
+              - listitem [ref=e313]:
+                - generic [ref=e316]: Physical in-state Registered Agent across Wyoming, Delaware, NM, and Florida
+              - listitem [ref=e317]:
+                - generic [ref=e320]: Official UK Registered Office for Companies House and HMRC correspondence
+              - listitem [ref=e321]:
+                - generic [ref=e324]: Daily mail scanning with prompt digital notifications
+              - listitem [ref=e325]:
+                - generic [ref=e328]: Clear annual renewal terms stated upfront before you pay
+            - link "View Address & Agent Details →" [ref=e329] [cursor=pointer]:
+              - /url: usa-formation.html
+        - article [ref=e330]:
+          - generic [ref=e331]:
+            - generic [ref=e332]:
+              - generic [ref=e333]: Tax ID & Federal Filings
+              - generic [ref=e334]: IRS & HMRC Prep
+            - generic [ref=e335]:
+              - generic [ref=e336]:
+                - generic [ref=e337]: IRS EIN Application (SS-4)
+                - strong [ref=e338]: No SSN Required
+              - generic [ref=e339]:
+                - generic [ref=e340]: ITIN Individual Tax ID
+                - strong [ref=e341]: Eligibility & Doc Review
+              - generic [ref=e342]:
+                - generic [ref=e343]: UK VAT & EORI Registration
+                - strong [ref=e344]: HMRC Coordination
+              - generic [ref=e345]:
+                - generic [ref=e346]: Foreign-Owned LLC Returns
+                - strong [ref=e347]: Form 5472 & 1120 Prep
+          - generic [ref=e348]:
+            - heading "Obtain Tax Identification Numbers & Stay Ahead of Filings" [level=3] [ref=e349]
+            - paragraph [ref=e350]: We prepare EIN, ITIN, UK VAT, and EORI applications and coordinate federal and statutory reporting.
+            - list [ref=e351]:
+              - listitem [ref=e352]:
+                - generic [ref=e355]: IRS EIN application preparation for non-US founders without an SSN (3–6 wks)
+              - listitem [ref=e356]:
+                - generic [ref=e359]: ITIN document review and Certified Acceptance Agent coordination where needed
+              - listitem [ref=e360]:
+                - generic [ref=e363]: UK VAT and EORI registration preparation for UK/EU commerce
+              - listitem [ref=e364]:
+                - generic [ref=e367]: USA Sales Tax state nexus review and registration support
+            - link "Explore Tax ID Support →" [ref=e368] [cursor=pointer]:
+              - /url: ein-itin.html
+        - article [ref=e369]:
+          - generic [ref=e370]:
+            - generic [ref=e371]:
+              - generic [ref=e372]: Banking Readiness Checklist
+              - generic [ref=e373]: Document Pack
+            - generic [ref=e374]:
+              - generic [ref=e375]:
+                - generic [ref=e376]: Formation Document Pack
+                - strong [ref=e377]: Verified & Compiled
+              - generic [ref=e378]:
+                - generic [ref=e379]: Commercial Address Proof
+                - strong [ref=e380]: Prepared
+              - generic [ref=e381]:
+                - generic [ref=e382]: Business Activity Summary
+                - strong [ref=e383]: Structured for Review
+              - generic [ref=e384]:
+                - generic [ref=e385]: Provider Approval Decision
+                - strong [ref=e386]: Determined by Provider
+          - generic [ref=e387]:
+            - heading "Prepare Clean Bank & Payment Account Applications" [level=3] [ref=e388]
+            - paragraph [ref=e389]: We help eligible clients compile formation packs and commercial summaries for Mercury, Relay, Stripe, Wise, Payoneer, and PayPal. No approval is guaranteed.
+            - list [ref=e390]:
+              - listitem [ref=e391]:
+                - generic [ref=e394]: Complete corporate formation and tax ID document bundle
+              - listitem [ref=e395]:
+                - generic [ref=e398]: Clear business activity and customer-market summary preparation
+              - listitem [ref=e399]:
+                - generic [ref=e402]: Step-by-step application guidance and follow-up question support
+              - listitem [ref=e403]:
+                - generic [ref=e406]: Independent assistance only — we are not affiliated with any provider
+            - link "Read Banking Support Scope →" [ref=e407] [cursor=pointer]:
+              - /url: banking-payment-support.html
+        - article [ref=e408]:
+          - generic [ref=e409]:
+            - generic [ref=e410]:
+              - generic [ref=e411]: Annual Compliance Calendar
+              - generic [ref=e412]: Good Standing
+            - generic [ref=e413]:
+              - generic [ref=e414]:
+                - generic [ref=e415]: US State Annual Report
+                - strong [ref=e416]: Tracked & Reminded
+              - generic [ref=e417]:
+                - generic [ref=e418]: UK Confirmation Statement
+                - strong [ref=e419]: Companies House Filing
+              - generic [ref=e420]:
+                - generic [ref=e421]: Registered Agent Renewal
+                - strong [ref=e422]: Advance Notification
+              - generic [ref=e423]:
+                - generic [ref=e424]: Statutory Accounts / CT600
+                - strong [ref=e425]: Coordinated Support
+          - generic [ref=e426]:
+            - heading "Keep Annual Reports, Taxes & Renewals on Schedule" [level=3] [ref=e427]
+            - paragraph [ref=e428]: Late filings lead to statutory penalties or entity dissolution. We track every due date and help you stay in good standing.
+            - list [ref=e429]:
+              - listitem [ref=e430]:
+                - generic [ref=e433]: Automated reminders ahead of state annual report and franchise tax dates
+              - listitem [ref=e434]:
+                - generic [ref=e437]: UK annual confirmation statement and statutory accounts coordination
+              - listitem [ref=e438]:
+                - generic [ref=e441]: Foreign-owned US LLC Form 5472 / 1120 preparation support
+              - listitem [ref=e442]:
+                - generic [ref=e445]: Transparent yearly renewal breakdown itemized before you commit
+            - link "Explore Annual Compliance →" [ref=e446] [cursor=pointer]:
+              - /url: annual-tax-compliance.html
+    - generic [ref=e448]:
+      - generic [ref=e449]:
+        - generic [ref=e450]: FORMATION & SUPPORT SERVICES
+        - heading "Services Built for Every Stage of Operation" [level=2] [ref=e451]
+        - paragraph [ref=e452]: Each service has its own eligibility checks and an agreed scope, so you only pay for what your business needs.
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - heading "Company Formation" [level=3] [ref=e458]
+          - paragraph [ref=e459]: Register a US LLC, US corporation or UK LTD.
+          - link "Learn more →" [ref=e460] [cursor=pointer]:
+            - /url: services.html#company-formation
+        - generic [ref=e461]:
+          - heading "EIN and ITIN" [level=3] [ref=e465]
+          - paragraph [ref=e466]: Support with tax identification numbers for eligible companies and individuals.
+          - link "Learn more →" [ref=e467] [cursor=pointer]:
+            - /url: ein-itin.html
+        - generic [ref=e468]:
+          - heading "Tax and Annual Compliance" [level=3] [ref=e472]
+          - paragraph [ref=e473]: Help with yearly filings for eligible US and UK companies.
+          - link "Learn more →" [ref=e474] [cursor=pointer]:
+            - /url: annual-tax-compliance.html
+        - generic [ref=e475]:
+          - heading "Banking and Payment Applications" [level=3] [ref=e479]
+          - paragraph [ref=e480]: Prepare documents for bank and payment provider applications.
+          - link "Learn more →" [ref=e481] [cursor=pointer]:
+            - /url: banking-payment-support.html
+        - generic [ref=e482]:
+          - heading "Trademark Registration" [level=3] [ref=e486]
+          - paragraph [ref=e487]: Support with trademark applications for your name and logo.
+          - link "Learn more →" [ref=e488] [cursor=pointer]:
+            - /url: trademark-registration.html
+        - generic [ref=e489]:
+          - heading "VAT and EORI" [level=3] [ref=e493]
+          - paragraph [ref=e494]: Support with UK VAT and EORI registration where eligible.
+          - link "Learn more →" [ref=e495] [cursor=pointer]:
+            - /url: vat-eori.html
+        - generic [ref=e496]:
+          - heading "Marketplace Setup" [level=3] [ref=e500]
+          - paragraph [ref=e501]: Prepare and set up seller accounts on online marketplaces.
+          - link "Learn more →" [ref=e502] [cursor=pointer]:
+            - /url: marketplace-setup.html
+        - generic [ref=e503]:
+          - heading "Brand Registry" [level=3] [ref=e507]
+          - paragraph [ref=e508]: Support with eligible marketplace brand registry applications.
+          - link "Learn more →" [ref=e509] [cursor=pointer]:
+            - /url: brand-registry.html
+      - generic [ref=e510]:
+        - generic [ref=e511]:
+          - text: Additional State Compliance
+          - heading "USA Sales Tax Support" [level=3] [ref=e512]
+          - paragraph [ref=e513]: Review of where you sell, registration preparation for states where needed, and guidance on filing schedules.
+        - link "Learn more →" [ref=e514] [cursor=pointer]:
+          - /url: usa-sales-tax.html
+    - generic [ref=e516]:
+      - generic [ref=e518]:
+        - generic [ref=e519]: GLOBAL REMOTE SUPPORT
+        - heading "Dedicated support for founders worldwide" [level=3] [ref=e520]
+        - paragraph [ref=e521]: We work with international founders around the world via WhatsApp, phone, and email during Monday to Friday, 9:00 AM – 6:00 PM (UTC+5). Our entire formation and compliance process is 100% remote—no office visit required. Share your target market, ownership structure, and planned activity so we can recommend the right setup and send an itemized quote.
+        - link "Chat on WhatsApp →" [ref=e522] [cursor=pointer]:
+          - /url: contact.html?text=Hello%2C%20I%20would%20like%20help%20with%20US%20or%20UK%20company%20formation.
+      - generic [ref=e523]:
+        - generic [ref=e524]:
+          - heading "Remote formation" [level=4] [ref=e525]
+          - paragraph [ref=e526]: Prepare US or UK applications from anywhere in the world, subject to identity and authority checks.
+        - generic [ref=e527]:
+          - heading "Global support hours" [level=4] [ref=e528]
+          - paragraph [ref=e529]: Reach our team by WhatsApp, phone, or email during Mon – Fri, 9:00 AM – 6:00 PM (UTC+5).
+        - generic [ref=e530]:
+          - heading "After formation" [level=4] [ref=e531]
+          - paragraph [ref=e532]: Review tax IDs, filings, renewals, and provider applications as separate steps.
+    - generic [ref=e534]:
+      - generic [ref=e535]:
+        - generic [ref=e536]: APPLICATION PREPARATION
+        - heading "Banking and Merchant" [level=2] [ref=e537]
+        - paragraph [ref=e538]: We help eligible clients prepare applications and supporting documents for international business banking and merchant payment providers.
+      - generic [ref=e539]:
+        - generic "Supported Banking and Payment Application Assistance" [ref=e540]:
+          - generic [ref=e541]: Mercury
+          - generic [ref=e543]: Relay
+          - generic [ref=e545]: Stripe
+          - generic [ref=e547]: Wise
+          - generic [ref=e549]: Payoneer
+          - generic [ref=e551]: PayPal
+          - generic [ref=e553]: Tide
+          - generic [ref=e555]: Taptap Send
+          - generic [ref=e557]: Slash
+          - generic [ref=e559]: Airwallex
+          - generic [ref=e561]: Zyla
+          - generic [ref=e563]: WorldFirst
+          - generic [ref=e565]: Sunrate
+          - generic [ref=e567]: PingPong
+        - generic [ref=e569]: We provide independent application assistance only. Each bank or provider decides whether to approve an account, and no approval is guaranteed. We are not affiliated with these providers.
+    - generic [ref=e574]:
+      - generic [ref=e575]:
+        - generic [ref=e576]: SIDE-BY-SIDE COMPARISON
+        - heading "US LLC vs. UK LTD at a Glance" [level=2] [ref=e577]
+        - paragraph [ref=e578]: Both give you a separate legal company with limited liability. Compare key parameters to find the right fit.
+      - generic [ref=e579]:
+        - button "All Parameters" [ref=e580] [cursor=pointer]
+        - button "Governance & Formation" [ref=e581] [cursor=pointer]
+        - button "Tax & Yearly Filings" [ref=e582] [cursor=pointer]
+      - table [ref=e584]:
+        - rowgroup [ref=e585]:
+          - row [ref=e586]:
+            - columnheader "Parameter" [ref=e587]
+            - columnheader "US LLC" [ref=e588]
+            - columnheader "UK LTD" [ref=e589]
+        - rowgroup [ref=e590]:
+          - row [ref=e591]:
+            - cell "Registered with" [ref=e592]
+            - cell "A US state (e.g., Wyoming, Delaware, Florida)" [ref=e593]
+            - cell "Companies House" [ref=e594]
+          - row [ref=e595]:
+            - cell "Owners are called" [ref=e596]
+            - cell "Members" [ref=e597]
+            - cell "Shareholders" [ref=e598]
+          - row [ref=e599]:
+            - cell "Run by" [ref=e600]
+            - cell "Members or managers" [ref=e601]
+            - cell "Directors" [ref=e602]
+          - row [ref=e603]:
+            - cell "Local address needed" [ref=e604]
+            - cell "A registered agent in the state" [ref=e605]
+            - cell "A registered office in the UK" [ref=e606]
+          - row [ref=e607]:
+            - cell "Tax ID" [ref=e608]
+            - cell "EIN from the IRS" [ref=e609]
+            - cell "Corporation Tax registration with HMRC" [ref=e610]
+          - row [ref=e611]:
+            - cell "Yearly filings" [ref=e612]
+            - cell "State annual report and federal tax filings" [ref=e613]
+            - cell "Confirmation statement, accounts, and tax return" [ref=e614]
+          - row [ref=e615]:
+            - cell "Often chosen by" [ref=e616]
+            - cell "Sellers and service providers working with US clients and platforms" [ref=e617]
+            - cell "Businesses working with UK and European customers" [ref=e618]
+      - generic [ref=e619]:
+        - paragraph [ref=e620]: Some founders register both. Ask us about registering a US LLC and UK LTD together.
+        - link "View Full Comparison Guide →" [ref=e621] [cursor=pointer]:
+          - /url: us-llc-vs-uk-ltd.html
+    - generic [ref=e624]:
+      - generic [ref=e630]:
+        - generic [ref=e631]: TRANSPARENT FEE PLEDGE
+        - heading "Itemized Government Fees. Zero Hidden Markups." [level=2] [ref=e632]
+        - paragraph [ref=e633]: Every written quote separates our flat service fee from exact state or Companies House fees—billed at cost. Review clear pre-filing cancellation terms before you pay.
+      - link "Read Refund Policy →" [ref=e634] [cursor=pointer]:
+        - /url: refund-cancellation-policy.html
+    - generic [ref=e636]:
+      - generic [ref=e637]:
+        - generic [ref=e638]: PACKAGES & PRICING
+        - heading "Clear Packages for US and UK Formation" [level=2] [ref=e639]
+        - paragraph [ref=e640]: One transparent set of packages at a time. Service fees are clearly separated from government fees.
+      - generic [ref=e641]:
+        - generic [ref=e642]: "Select Market:"
+        - radiogroup "Formation Jurisdiction Selector" [ref=e643]:
+          - radio "USA Formation" [checked] [ref=e644] [cursor=pointer]
+          - radio "UK Formation" [ref=e645] [cursor=pointer]
+      - generic [ref=e646]:
+        - generic [ref=e647]:
+          - generic [ref=e648]:
+            - heading "Starter" [level=3] [ref=e649]
+            - paragraph [ref=e650]: Essential formation filing and portal access for lean founders.
+            - generic [ref=e651]:
+              - generic [ref=e652]: $
+              - generic [ref=e653]: "199"
+              - generic [ref=e654]: one-time
+            - paragraph [ref=e655]: + state filing fee charged separately at cost
+          - list [ref=e656]:
+            - listitem [ref=e657]:
+              - text: ✓
+              - strong [ref=e658]: "LLC filing assistance:"
+              - text: State submission coordination
+            - listitem [ref=e659]:
+              - text: ✓
+              - strong [ref=e660]: "Operating Agreement template:"
+              - text: Customized governing file
+            - listitem [ref=e661]:
+              - text: ✓
+              - strong [ref=e662]: "Client portal access:"
+              - text: Digital corporate vault
+            - listitem [ref=e663]:
+              - text: ✓
+              - strong [ref=e664]: "Compliance guidance:"
+              - text: Initial calendar & reminders
+          - link "Choose Starter" [ref=e665] [cursor=pointer]:
+            - /url: contact.html?plan=starter
+        - generic [ref=e666]:
+          - generic [ref=e667]: Most Popular
+          - generic [ref=e668]:
+            - heading "Plus" [level=3] [ref=e669]
+            - paragraph [ref=e670]: Registered agent privacy, commercial address, and EIN support.
+            - generic [ref=e671]:
+              - generic [ref=e672]: $
+              - generic [ref=e673]: "499"
+              - generic [ref=e674]: /year
+            - paragraph [ref=e675]: + state filing fee charged separately at cost
+          - list [ref=e676]:
+            - listitem [ref=e677]:
+              - text: ✓
+              - strong [ref=e678]: "Everything in Starter, plus:"
+            - listitem [ref=e679]:
+              - text: ✓
+              - strong [ref=e680]: "Registered agent service:"
+              - text: Full 1st year included
+            - listitem [ref=e681]:
+              - text: ✓
+              - strong [ref=e682]: "Business address service:"
+              - text: Commercial address & mail scanning
+            - listitem [ref=e683]:
+              - text: ✓
+              - strong [ref=e684]: "EIN assistance:"
+              - text: IRS application preparation
+          - link "Choose Plus" [ref=e685] [cursor=pointer]:
+            - /url: contact.html?plan=plus
+        - generic [ref=e686]:
+          - generic [ref=e687]:
+            - heading "Complete" [level=3] [ref=e688]
+            - paragraph [ref=e689]: Full formation plus bank and merchant application preparation.
+            - generic [ref=e690]:
+              - generic [ref=e691]: $
+              - generic [ref=e692]: "999"
+              - generic [ref=e693]: /year
+            - paragraph [ref=e694]: + state filing fee charged separately at cost
+          - list [ref=e695]:
+            - listitem [ref=e696]:
+              - text: ✓
+              - strong [ref=e697]: "Everything in Plus, plus:"
+            - listitem [ref=e698]:
+              - text: ✓
+              - strong [ref=e699]: "Bank application support:"
+              - text: Document pack prep (no guarantee)
+            - listitem [ref=e700]:
+              - text: ✓
+              - strong [ref=e701]: "Merchant account support:"
+              - text: Gateway guidance (no guarantee)
+            - listitem [ref=e702]:
+              - text: ✓
+              - strong [ref=e703]: "Priority support desk:"
+              - text: Direct liaison & amendments
+          - link "Choose Complete" [ref=e704] [cursor=pointer]:
+            - /url: contact.html?plan=complete
+      - button "Compare All Features ↓" [ref=e706] [cursor=pointer]
+      - generic [ref=e707]:
+        - strong [ref=e708]: "Optional Add-Ons:"
+        - generic [ref=e709]:
+          - generic [ref=e710]: ITIN Application
+          - generic [ref=e711]: Expedited Filing
+          - generic [ref=e712]: Extra Mail Handling
+          - generic [ref=e713]: Trademark Filing
+          - generic [ref=e714]: Annual Tax Plan
+      - generic [ref=e715]:
+        - strong [ref=e716]: "Pricing Note:"
+        - text: The prices shown are our service fees only. Government fees, such as state filing fees and the Companies House fee, are charged separately at cost unless a written quote says otherwise. Taxes, yearly renewals, filings and optional work are itemized in your quote. Before you pay, we confirm the billing currency, exactly what is included, the first-year total and the recurring costs. We never include a guarantee of approval from banks or providers.
+      - generic [ref=e717]:
+        - heading "Not Sure Which Package Fits? Try Our 2-Question Plan Matcher" [level=3] [ref=e718]
+        - paragraph [ref=e719]: Select your market and support needs to see our recommended package.
+        - generic [ref=e720]:
+          - generic [ref=e721]:
+            - strong [ref=e722]: 1. Which market are you forming in?
+            - generic [ref=e723]:
+              - button "United States (US LLC)" [ref=e724] [cursor=pointer]
+              - button "United Kingdom (UK LTD)" [ref=e725] [cursor=pointer]
+          - generic [ref=e726]:
+            - strong [ref=e727]: 2. What level of ongoing support do you need?
+            - generic [ref=e728]:
+              - button "Filing only" [ref=e729] [cursor=pointer]
+              - button "Address + Tax ID" [ref=e730] [cursor=pointer]
+              - button "Full + Bank Prep" [ref=e731] [cursor=pointer]
+        - generic [ref=e732]:
+          - generic [ref=e733]:
+            - text: Recommended Plan
+            - heading "USA Plus Package ($499/year + state fee)" [level=4] [ref=e734]
+            - paragraph [ref=e735]: Includes LLC filing, 1st year Registered Agent, commercial address, and IRS EIN preparation.
+          - link "Request Quote for This Plan →" [ref=e736] [cursor=pointer]:
+            - /url: contact.html?plan=plus
+    - generic [ref=e739]:
+      - generic [ref=e740]:
+        - generic [ref=e741]: FOUNDER STORIES
+        - heading "You Build It. We Handle the Rest." [level=2] [ref=e742]: You Build It.We Handle the Rest.
+        - paragraph [ref=e743]: Cross-border founders rely on Ashtrics Inc for clear timelines, itemized fees, and responsive WhatsApp and email support from formation through annual compliance.
+        - generic [ref=e744]:
+          - generic [ref=e745]:
+            - strong [ref=e746]: 2 Markets
+            - generic [ref=e747]: US LLC & UK LTD
+          - generic [ref=e748]:
+            - strong [ref=e749]: 100%
+            - generic [ref=e750]: Remote Global Filing
+          - generic [ref=e751]:
+            - strong [ref=e752]: 24h
+            - generic [ref=e753]: WhatsApp & Email Reply
+          - generic [ref=e754]:
+            - strong [ref=e755]: $0
+            - generic [ref=e756]: Hidden Fee Policy
+      - generic "Client testimonials" [ref=e757]:
+        - generic [ref=e758]:
+          - article [ref=e759]:
+            - generic "5 out of 5 stars" [ref=e760]:
+              - generic [ref=e761]: ★
+              - generic [ref=e762]: ★
+              - generic [ref=e763]: ★
+              - generic [ref=e764]: ★
+              - generic [ref=e765]: ★
+            - paragraph [ref=e766]: “Starting my first US LLC from abroad felt overwhelming until my first call with Ashtrics Inc. Every state fee and step was itemized upfront, and the process stayed smooth from start to finish.”
+            - generic [ref=e767]:
+              - generic [ref=e768]: AH
+              - generic [ref=e769]:
+                - strong [ref=e770]: Adeel Hassan
+                - generic [ref=e771]: PK Pakistan
+          - article [ref=e772]:
+            - generic "5 out of 5 stars" [ref=e773]:
+              - generic [ref=e774]: ★
+              - generic [ref=e775]: ★
+              - generic [ref=e776]: ★
+              - generic [ref=e777]: ★
+              - generic [ref=e778]: ★
+            - paragraph [ref=e779]: “We are very grateful for the clear communication and structured document checklist that helped us get our Wyoming LLC and EIN organized without back-and-forth delays.”
+            - generic [ref=e780]:
+              - generic [ref=e781]: ZK
+              - generic [ref=e782]:
+                - strong [ref=e783]: Zainab Khan
+                - generic [ref=e784]: AE United Arab Emirates
+          - article [ref=e785]:
+            - generic "5 out of 5 stars" [ref=e786]:
+              - generic [ref=e787]: ★
+              - generic [ref=e788]: ★
+              - generic [ref=e789]: ★
+              - generic [ref=e790]: ★
+              - generic [ref=e791]: ★
+            - paragraph [ref=e792]: “Great service and outstanding founder support. Having our Registered Agent notices and tax calendar in one place saved us hours every month.”
+            - generic [ref=e793]:
+              - generic [ref=e794]: TM
+              - generic [ref=e795]:
+                - strong [ref=e796]: Tariq Mahmood
+                - generic [ref=e797]: GB United Kingdom
+          - article [aria-hidden] [ref=e798]:
+            - generic [ref=e799]:
+              - generic [ref=e800]: ★
+              - generic [ref=e801]: ★
+              - generic [ref=e802]: ★
+              - generic [ref=e803]: ★
+              - generic [ref=e804]: ★
+            - paragraph [ref=e805]: “Starting my first US LLC from abroad felt overwhelming until my first call with Ashtrics Inc. Every state fee and step was itemized upfront, and the process stayed smooth from start to finish.”
+            - generic [ref=e806]:
+              - generic [ref=e807]: AH
+              - generic [ref=e808]:
+                - strong [ref=e809]: Adeel Hassan
+                - generic [ref=e810]: PK Pakistan
+          - article [aria-hidden] [ref=e811]:
+            - generic [ref=e812]:
+              - generic [ref=e813]: ★
+              - generic [ref=e814]: ★
+              - generic [ref=e815]: ★
+              - generic [ref=e816]: ★
+              - generic [ref=e817]: ★
+            - paragraph [ref=e818]: “We are very grateful for the clear communication and structured document checklist that helped us get our Wyoming LLC and EIN organized without back-and-forth delays.”
+            - generic [ref=e819]:
+              - generic [ref=e820]: ZK
+              - generic [ref=e821]:
+                - strong [ref=e822]: Zainab Khan
+                - generic [ref=e823]: AE United Arab Emirates
+          - article [aria-hidden] [ref=e824]:
+            - generic [ref=e825]:
+              - generic [ref=e826]: ★
+              - generic [ref=e827]: ★
+              - generic [ref=e828]: ★
+              - generic [ref=e829]: ★
+              - generic [ref=e830]: ★
+            - paragraph [ref=e831]: “Great service and outstanding founder support. Having our Registered Agent notices and tax calendar in one place saved us hours every month.”
+            - generic [ref=e832]:
+              - generic [ref=e833]: TM
+              - generic [ref=e834]:
+                - strong [ref=e835]: Tariq Mahmood
+                - generic [ref=e836]: GB United Kingdom
+        - generic [ref=e837]:
+          - article [ref=e838]:
+            - generic "5 out of 5 stars" [ref=e839]:
+              - generic [ref=e840]: ★
+              - generic [ref=e841]: ★
+              - generic [ref=e842]: ★
+              - generic [ref=e843]: ★
+              - generic [ref=e844]: ★
+            - paragraph [ref=e845]: “As a first-time founder, my biggest concern was understanding the paperwork and knowing what to do next. Ashtrics Inc answered every question within a day and prepared our UK LTD and bank application pack cleanly.”
+            - generic [ref=e846]:
+              - generic [ref=e847]: MH
+              - generic [ref=e848]:
+                - strong [ref=e849]: Mahmudul Hasan
+                - generic [ref=e850]: GB United Kingdom
+          - article [ref=e851]:
+            - generic "5 out of 5 stars" [ref=e852]:
+              - generic [ref=e853]: ★
+              - generic [ref=e854]: ★
+              - generic [ref=e855]: ★
+              - generic [ref=e856]: ★
+              - generic [ref=e857]: ★
+            - paragraph [ref=e858]: “Clean EIN coordination and zero surprise charges. Knowing the exact government fee vs. service fee before paying made all the difference.”
+            - generic [ref=e859]:
+              - generic [ref=e860]: MK
+              - generic [ref=e861]:
+                - strong [ref=e862]: Muhammad Khurshid
+                - generic [ref=e863]: SA Saudi Arabia
+          - article [ref=e864]:
+            - generic "5 out of 5 stars" [ref=e865]:
+              - generic [ref=e866]: ★
+              - generic [ref=e867]: ★
+              - generic [ref=e868]: ★
+              - generic [ref=e869]: ★
+              - generic [ref=e870]: ★
+            - paragraph [ref=e871]: “Everything is clear and easy to follow. They walked us through US LLC vs UK LTD trade-offs on a quick call before we chose our plan.”
+            - generic [ref=e872]:
+              - generic [ref=e873]: SR
+              - generic [ref=e874]:
+                - strong [ref=e875]: Sana Raza
+                - generic [ref=e876]: DE Germany
+          - article [aria-hidden] [ref=e877]:
+            - generic [ref=e878]:
+              - generic [ref=e879]: ★
+              - generic [ref=e880]: ★
+              - generic [ref=e881]: ★
+              - generic [ref=e882]: ★
+              - generic [ref=e883]: ★
+            - paragraph [ref=e884]: “As a first-time founder, my biggest concern was understanding the paperwork and knowing what to do next. Ashtrics Inc answered every question within a day and prepared our UK LTD and bank application pack cleanly.”
+            - generic [ref=e885]:
+              - generic [ref=e886]: MH
+              - generic [ref=e887]:
+                - strong [ref=e888]: Mahmudul Hasan
+                - generic [ref=e889]: GB United Kingdom
+          - article [aria-hidden] [ref=e890]:
+            - generic [ref=e891]:
+              - generic [ref=e892]: ★
+              - generic [ref=e893]: ★
+              - generic [ref=e894]: ★
+              - generic [ref=e895]: ★
+              - generic [ref=e896]: ★
+            - paragraph [ref=e897]: “Clean EIN coordination and zero surprise charges. Knowing the exact government fee vs. service fee before paying made all the difference.”
+            - generic [ref=e898]:
+              - generic [ref=e899]: MK
+              - generic [ref=e900]:
+                - strong [ref=e901]: Muhammad Khurshid
+                - generic [ref=e902]: SA Saudi Arabia
+          - article [aria-hidden] [ref=e903]:
+            - generic [ref=e904]:
+              - generic [ref=e905]: ★
+              - generic [ref=e906]: ★
+              - generic [ref=e907]: ★
+              - generic [ref=e908]: ★
+              - generic [ref=e909]: ★
+            - paragraph [ref=e910]: “Everything is clear and easy to follow. They walked us through US LLC vs UK LTD trade-offs on a quick call before we chose our plan.”
+            - generic [ref=e911]:
+              - generic [ref=e912]: SR
+              - generic [ref=e913]:
+                - strong [ref=e914]: Sana Raza
+                - generic [ref=e915]: DE Germany
+    - generic [ref=e917]:
+      - generic [ref=e918]:
+        - generic [ref=e919]: FREQUENTLY ASKED QUESTIONS
+        - heading "Clear Answers Before You Start" [level=2] [ref=e920]
+      - generic [ref=e921]:
+        - generic [ref=e922]:
+          - button "Do you guarantee a bank or payment account? +" [ref=e923] [cursor=pointer]:
+            - generic [ref=e924]: Do you guarantee a bank or payment account?
+            - generic [ref=e925]: +
+          - paragraph [ref=e927]: No. We prepare applications and supporting documents, but each provider decides whether to approve an account.
+        - generic [ref=e928]:
+          - button "Do I have to visit your office? +" [ref=e929] [cursor=pointer]:
+            - generic [ref=e930]: Do I have to visit your office?
+            - generic [ref=e931]: +
+          - paragraph [ref=e933]: No. Consultations, document collection, and updates can be handled remotely by WhatsApp, phone, and email.
+        - generic [ref=e934]:
+          - button "How long does registration take? +" [ref=e935] [cursor=pointer]:
+            - generic [ref=e936]: How long does registration take?
+            - generic [ref=e937]: +
+          - paragraph [ref=e939]: It depends on the country, the state, and the services you choose. Our itemized quote gives an estimated timeline for your case. Extra steps such as EIN, ITIN, VAT, or bank applications can take longer.
+        - generic [ref=e940]:
+          - button "Can someone who is not a US resident form an LLC? +" [ref=e941] [cursor=pointer]:
+            - generic [ref=e942]: Can someone who is not a US resident form an LLC?
+            - generic [ref=e943]: +
+          - paragraph [ref=e945]: In most states, yes. Rules, fees, and taxes vary by state and by your business structure.
+        - generic [ref=e946]:
+          - button "Can I own a UK company from another country? +" [ref=e947] [cursor=pointer]:
+            - generic [ref=e948]: Can I own a UK company from another country?
+            - generic [ref=e949]: +
+          - paragraph [ref=e951]: Generally yes. You need valid identification, company details, director identity verification, and a UK registered office address.
+        - generic [ref=e952]:
+          - button "What does a US LLC or UK LTD need every year? +" [ref=e953] [cursor=pointer]:
+            - generic [ref=e954]: What does a US LLC or UK LTD need every year?
+            - generic [ref=e955]: +
+          - paragraph [ref=e957]: A US LLC usually needs a registered agent, a state annual report or fee, and federal tax filings (including information returns for foreign-owned LLCs). A UK LTD needs a confirmation statement, annual accounts, and a Corporation Tax return, plus VAT returns if registered.
+      - button "Load More FAQs →" [ref=e959] [cursor=pointer]
+      - link "Ask on WhatsApp →" [ref=e961] [cursor=pointer]:
+        - /url: contact.html?text=Hello%2C%20I%20have%20a%20question%20about%20company%20formation.
+    - generic [ref=e963]:
+      - generic [ref=e964]:
+        - generic [ref=e965]: FOUNDER GUIDES
+        - heading "Practical Guides for Cross-Border Founders" [level=2] [ref=e966]
+      - generic [ref=e967]:
+        - link "Comparison US LLC vs UK LTD for International Founders A clear comparison of the two corporate structures, governance, and reporting duties. Read guide →" [ref=e968] [cursor=pointer]:
+          - /url: resources.html#guide-us-vs-uk
+          - generic [ref=e969]: Comparison
+          - heading "US LLC vs UK LTD for International Founders" [level=3] [ref=e970]
+          - paragraph [ref=e971]: A clear comparison of the two corporate structures, governance, and reporting duties.
+          - generic [ref=e972]: Read guide →
+        - link "USA Costs US LLC formation cost What the service fee, state filing fee, registered agent, and yearly costs look like. Read guide →" [ref=e973] [cursor=pointer]:
+          - /url: resources.html#guide-us-costs
+          - generic [ref=e974]: USA Costs
+          - heading "US LLC formation cost" [level=3] [ref=e975]
+          - paragraph [ref=e976]: What the service fee, state filing fee, registered agent, and yearly costs look like.
+          - generic [ref=e977]: Read guide →
+        - link "UK Costs UK LTD registration cost What the service fee, Companies House fee, registered office, and yearly costs look like. Read guide →" [ref=e978] [cursor=pointer]:
+          - /url: resources.html#guide-uk-costs
+          - generic [ref=e979]: UK Costs
+          - heading "UK LTD registration cost" [level=3] [ref=e980]
+          - paragraph [ref=e981]: What the service fee, Companies House fee, registered office, and yearly costs look like.
+          - generic [ref=e982]: Read guide →
+    - generic [ref=e985]:
+      - generic [ref=e986]:
+        - generic [ref=e987]: GET AN ITEMIZED QUOTE
+        - heading "Ready to start your US or UK company?" [level=2] [ref=e988]
+        - paragraph [ref=e989]: Talk to our team about formation, tax IDs, compliance, and the support your business needs. We confirm exact scope, billing currency, and government fees before you pay.
+        - generic [ref=e990]:
+          - link "Chat on WhatsApp" [ref=e991] [cursor=pointer]:
+            - /url: contact.html?text=Hello%2C%20I%20would%20like%20help%20starting%20my%20company.
+          - link "Compare Packages" [ref=e992] [cursor=pointer]:
+            - /url: pricing.html
+      - generic [ref=e993]:
+        - heading "Request an Itemized Quote" [level=3] [ref=e994]
+        - paragraph [ref=e995]: Never share passports or ID uploads on public forms.
+        - generic [ref=e996]:
+          - textbox "Full name *" [ref=e997]
+          - generic [ref=e998]:
+            - textbox "Email address *" [ref=e999]
+            - textbox "WhatsApp / phone *" [ref=e1000]
+          - generic [ref=e1001]:
+            - textbox "Country of residence *" [ref=e1002]
+            - combobox [ref=e1003]:
+              - option "Service of interest *" [selected]
+              - option "USA formation"
+              - option "UK formation"
+              - option "EIN or ITIN"
+              - option "Tax and compliance"
+              - option "Banking support"
+              - option "Trademark"
+              - option "Other"
+          - textbox "Brief business activity (e.g., SaaS, e-commerce) *" [ref=e1004]
+          - generic [ref=e1005]:
+            - checkbox "I agree to the Privacy Policy." [ref=e1006]
+            - generic [ref=e1007]:
+              - text: I agree to the
+              - link "Privacy Policy" [ref=e1008] [cursor=pointer]:
+                - /url: privacy-policy.html
+              - text: .
+          - button "Request a Quote →" [ref=e1009] [cursor=pointer]
+  - region "Compliance Reminders Newsletter" [ref=e1010]:
+    - generic [ref=e1012]:
+      - generic [ref=e1013]:
+        - heading "Monthly US & UK Compliance Deadline Reminders" [level=3] [ref=e1014]
+        - paragraph [ref=e1015]: One concise monthly note covering state annual reports, Form 5472, and Companies House dates. Zero spam.
+      - generic [ref=e1016]:
+        - textbox "Email address for compliance reminders" [ref=e1017]:
+          - /placeholder: Enter your email address
+        - button "Subscribe →" [ref=e1018] [cursor=pointer]
+  - contentinfo [ref=e1019]:
+    - generic [ref=e1020]:
+      - generic [ref=e1021]:
+        - generic [ref=e1022]:
+          - paragraph [ref=e1028]: Ashtrics Inc provides company formation and business support services for founders worldwide. Clear steps, itemized costs, and guidance after formation.
+          - generic [ref=e1029]:
+            - paragraph [ref=e1030]:
+              - strong [ref=e1031]: "Office:"
+              - text: Karachi, Pakistan
+            - paragraph [ref=e1032]:
+              - strong [ref=e1033]: "Hours:"
+              - text: "Mon – Fri: 9:00 AM – 6:00 PM (UTC+5)"
+            - paragraph [ref=e1034]:
+              - strong [ref=e1035]: "Email:"
+              - link "support@ashtricsinc.com" [ref=e1036] [cursor=pointer]:
+                - /url: mailto:support@ashtricsinc.com
+            - paragraph [ref=e1037]:
+              - strong [ref=e1038]: "Phone:"
+              - link "WhatsApp / Email Support" [ref=e1039] [cursor=pointer]:
+                - /url: tel:WhatsApp / Email Support
+        - generic [ref=e1040]:
+          - heading "USA Services" [level=4] [ref=e1041]
+          - list [ref=e1042]:
+            - listitem [ref=e1043]:
+              - link "USA Formation" [ref=e1044] [cursor=pointer]:
+                - /url: usa-formation.html
+            - listitem [ref=e1045]:
+              - link "EIN and ITIN" [ref=e1046] [cursor=pointer]:
+                - /url: ein-itin.html
+            - listitem [ref=e1047]:
+              - link "USA Sales Tax" [ref=e1048] [cursor=pointer]:
+                - /url: usa-sales-tax.html
+            - listitem [ref=e1049]:
+              - link "Annual Tax and Compliance" [ref=e1050] [cursor=pointer]:
+                - /url: annual-tax-compliance.html
+        - generic [ref=e1051]:
+          - heading "UK Services" [level=4] [ref=e1052]
+          - list [ref=e1053]:
+            - listitem [ref=e1054]:
+              - link "UK Formation" [ref=e1055] [cursor=pointer]:
+                - /url: uk-formation.html
+            - listitem [ref=e1056]:
+              - link "VAT and EORI" [ref=e1057] [cursor=pointer]:
+                - /url: vat-eori.html
+            - listitem [ref=e1058]:
+              - link "Confirmation Statement" [ref=e1059] [cursor=pointer]:
+                - /url: uk-formation.html#confirmation-statement
+            - listitem [ref=e1060]:
+              - link "US LLC vs UK LTD" [ref=e1061] [cursor=pointer]:
+                - /url: us-llc-vs-uk-ltd.html
+        - generic [ref=e1062]:
+          - heading "Business Support" [level=4] [ref=e1063]
+          - list [ref=e1064]:
+            - listitem [ref=e1065]:
+              - link "Banking Support" [ref=e1066] [cursor=pointer]:
+                - /url: banking-payment-support.html
+            - listitem [ref=e1067]:
+              - link "Trademark Registration" [ref=e1068] [cursor=pointer]:
+                - /url: trademark-registration.html
+            - listitem [ref=e1069]:
+              - link "Marketplace Setup" [ref=e1070] [cursor=pointer]:
+                - /url: marketplace-setup.html
+            - listitem [ref=e1071]:
+              - link "Brand Registry" [ref=e1072] [cursor=pointer]:
+                - /url: brand-registry.html
+        - generic [ref=e1073]:
+          - heading "Company" [level=4] [ref=e1074]
+          - list [ref=e1075]:
+            - listitem [ref=e1076]:
+              - link "About Us" [ref=e1077] [cursor=pointer]:
+                - /url: about.html
+            - listitem [ref=e1078]:
+              - link "Contact Us" [ref=e1079] [cursor=pointer]:
+                - /url: contact.html
+            - listitem [ref=e1080]:
+              - link "Pricing" [ref=e1081] [cursor=pointer]:
+                - /url: pricing.html
+            - listitem [ref=e1082]:
+              - link "Resources" [ref=e1083] [cursor=pointer]:
+                - /url: resources.html
+            - listitem [ref=e1084]:
+              - link "Services" [ref=e1085] [cursor=pointer]:
+                - /url: services.html
+        - generic [ref=e1086]:
+          - heading "Legal" [level=4] [ref=e1087]
+          - list [ref=e1088]:
+            - listitem [ref=e1089]:
+              - link "Privacy Policy" [ref=e1090] [cursor=pointer]:
+                - /url: privacy-policy.html
+            - listitem [ref=e1091]:
+              - link "Terms & Conditions" [ref=e1092] [cursor=pointer]:
+                - /url: terms-conditions.html
+            - listitem [ref=e1093]:
+              - link "Refund & Cancellation" [ref=e1094] [cursor=pointer]:
+                - /url: refund-cancellation-policy.html
+            - listitem [ref=e1095]:
+              - link "Legal Disclaimer" [ref=e1096] [cursor=pointer]:
+                - /url: legal-disclaimer.html
+      - paragraph [ref=e1098]:
+        - strong [ref=e1099]: "Disclaimer:"
+        - text: Ashtrics Inc provides company formation and business support services. We are not a law firm, accounting firm or tax advisor and do not give legal, tax or financial advice. Banking, payment processor and marketplace approvals are decided only by the relevant provider. Fees, timelines and requirements vary by state and country.
+      - generic [ref=e1100]:
+        - paragraph [ref=e1101]: © 2026 Ashtrics Inc. All rights reserved.
+        - paragraph [ref=e1102]: Karachi, Pakistan | Operating Globally
+  - link "Chat with Ashtrics Inc on WhatsApp" [ref=e1103] [cursor=pointer]:
+    - /url: contact.html?text=Hello%2C%20I%20would%20like%20help%20with%20company%20formation.
+    - generic: Chat with us on WhatsApp
+  - region "Cookie Notice" [ref=e1106]:
+    - generic [ref=e1107]: We use essential cookies to keep your browsing smooth.
+    - button "OK" [ref=e1108] [cursor=pointer]

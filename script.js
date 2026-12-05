@@ -982,7 +982,7 @@ function initMasterUxControls() {
         const y = Math.random() * starsCanvas.height * 0.85;
         const r = Math.random() * 1.4 + 0.3;
         const alpha = Math.random() * 0.55 + 0.15;
-        sCtx.fillStyle = i % 7 === 0 ? `rgba(242, 169, 24, ${alpha})` : `rgba(255, 255, 255, ${alpha})`;
+        sCtx.fillStyle = i % 7 === 0 ? `rgba(233, 163, 29, ${alpha})` : `rgba(255, 255, 255, ${alpha})`;
         sCtx.beginPath();
         sCtx.arc(x, y, r, 0, Math.PI * 2);
         sCtx.fill();
@@ -1095,7 +1095,7 @@ function initMasterUxControls() {
       ctx.fillStyle = grad;
       ctx.fill();
       ctx.lineWidth = 1.5;
-      ctx.strokeStyle = 'rgba(0, 93, 149, 0.7)';
+      ctx.strokeStyle = 'rgba(0, 101, 153, 0.7)';
       ctx.stroke();
 
       // Latitude / Longitude wireframe

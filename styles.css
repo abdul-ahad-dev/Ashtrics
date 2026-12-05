@@ -10497,3 +10497,86 @@ video {
   color: var(--ink-primary);
   letter-spacing: -0.01em;
 }
+
+
+/* ==========================================================================
+   HIGH-CONTRAST SECTION COLOR RHYTHM (2026-12-06c)
+   ========================================================================== */
+.hero-section.hero-cosmic {
+  background: radial-gradient(circle at 50% 85%, rgba(0, 101, 153, 0.35) 0%, #071826 65%) !important;
+  background-color: #071826 !important;
+  color: #FFFFFF !important;
+}
+
+.choose-market-section {
+  background-color: #FFFFFF;
+}
+
+.choose-market-section .market-card,
+.choose-market-section .jurisdiction-card {
+  background-color: #F0F6FA;
+  border-top: 3px solid #006599;
+}
+
+.core-services-section,
+.support-suite-section,
+.one-place-section {
+  background-color: #F0F6FA;
+}
+
+.core-services-section .service-card,
+.support-suite-section .suite-panel,
+.one-place-section .suite-panel {
+  background-color: #FFFFFF;
+  border: 1px solid #D6E4EE;
+}
+
+#feePledge,
+.fee-pledge-section {
+  background-color: #E6F2F8;
+  border-top: 1px solid #B8D8EA;
+  border-bottom: 1px solid #B8D8EA;
+}
+
+.pricing-section,
+#packagesPreview {
+  background-color: #071826;
+  color: #FFFFFF;
+}
+
+.pricing-section .section-title,
+#packagesPreview .section-title {
+  color: #FFFFFF;
+}
+
+.pricing-section .section-subtitle,
+#packagesPreview .section-subtitle {
+  color: #CBD5E1;
+}
+
+.pricing-section .pricing-card,
+#packagesPreview .pricing-card {
+  background-color: #FFFFFF;
+  color: #0B192C;
+}
+
+.final-cta-section {
+  background: linear-gradient(135deg, #006599 0%, #071826 100%);
+  color: #FFFFFF;
+}
+
+.final-cta-section h2,
+.final-cta-section .section-title {
+  color: #FFFFFF;
+}
+
+.site-footer {
+  background-color: #071826 !important;
+  color: #E2E8F0;
+}
+
+.site-footer .footer-logo-wrap,
+.site-footer .brand-logo-link {
+  background: transparent !important;
+  box-shadow: none !important;
+}
